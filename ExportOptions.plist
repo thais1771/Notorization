@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Distribute outside the Mac App Store (Developer ID). -->
+    <key>method</key>
+    <string>developer-id</string>
+
+    <!-- Your Apple Developer Team ID (Apple Developer → Membership). -->
+    <key>teamID</key>
+    <string>YOUR_TEAM_ID</string>
+
+    <!-- Let Xcode pick the matching "Developer ID Application" cert & profile. -->
+    <key>signingStyle</key>
+    <string>automatic</string>
+
+    <!-- Include the notarization ticket step handled by the release script. -->
+    <key>destination</key>
+    <string>export</string>
+</dict>
+</plist>
